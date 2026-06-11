@@ -1,0 +1,15 @@
+# Arduino
+build/
+*.elf
+*.hex
+
+# Python
+__pycache__/
+*.pyc
+.env/
+venv/
+
+# IDEs y OS
+.vscode/
+.idea/
+.DS_Store
